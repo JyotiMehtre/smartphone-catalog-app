@@ -1,0 +1,29 @@
+[project]
+name = "smartphone-catalog"
+version = "1.0.0"
+description = "smartphone_catalog"
+readme = "README.md"
+authors = [
+    { name = "My-code48", email = "jyotimehtre90@gmail.in" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+smartphone-catalog = "smartphone_catalog:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests"
+]
